@@ -1,0 +1,25 @@
+[project]
+name = "langgraph-project"
+version = "0.1.0"
+description = "RAG Project using LLama-Index + Sentence Transformer + LangGraph"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "boto3>=1.42.24",
+    "fastapi>=0.128.0",
+    "llama-index<0.14",
+    "llama-index-embeddings-huggingface>=0.6.1",
+    "llama-index-readers-web>=0.5.6",
+    "llama-index-vector-stores-pinecone>=0.7.1",
+    "notebook>=7.5.0",
+    "pinecone[grpc]>=7.3.0",
+    "prefect>=3.6.9",
+    "prefect-client>=3.6.9",
+    "pymupdf>=1.26.7",
+    "sentence-transformers>=5.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipywidgets>=8.1.8",
+]
